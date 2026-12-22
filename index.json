@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "routes": [
+    {
+      "name": "【内置】夏露露村-采集测试",
+      "description": "这是一条助手内置的夏露露村所有采集点测试路线，预估耗时10min",
+      "map": "夏露露村",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 62,
+      "path": "助手内置/【内置】夏露露村-采集测试-816f2d3b.json",
+      "sha256": "656fb347df84ad2c8b39a23a28fcdbab5a3191a60703ae87aeb8990770e421c7"
+    },
+    {
+      "name": "【内置】弗利斯城邦-特殊奇波扫图测试",
+      "description": "这是一条城邦扫描特殊奇波的扫图测试路线，需要提前将坐骑1号栏换成蝴蝶，耗时预估50min。扫描到特殊奇波会截图保存。",
+      "map": "弗利斯城邦",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 153,
+      "path": "助手内置/【内置】弗利斯城邦-特殊奇波扫图测试-7412284e.json",
+      "sha256": "b11c234c17ce9a91416c162a992cb60b43ae0594c163d4fa55ab0cafa2a1c13a"
+    },
+    {
+      "name": "【内置】弗利斯城邦-采蛋测试",
+      "description": "这是一条内置的弗利斯城邦的采蛋测试路线，期间默认打开特殊奇波扫描，注意1号坐骑放蝴蝶，预计时长60分钟",
+      "map": "弗利斯城邦",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 329,
+      "path": "助手内置/【内置】弗利斯城邦-采蛋测试-3f28f8e9.json",
+      "sha256": "c34f91a63001fb1643911bbaa056a5b66fac3e74a9b51b10104a1348521e4e54"
+    },
+    {
+      "name": "【内置】新芽山谷-特殊奇波扫图测试",
+      "description": "这是一条新芽山谷扫描特殊奇波的扫图测试路线，需要提前将坐骑1号栏换成蝴蝶，耗时预估30min。扫描到特殊奇波会截图保存在logs文件夹内。",
+      "map": "新芽山谷",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 113,
+      "path": "助手内置/【内置】新芽山谷-特殊奇波扫图测试-c3509736.json",
+      "sha256": "bf10ce297a1e8fc5ab3f4d888d83d4ddb23c5f50b26ee8cdf0eaf1829070b19c"
+    }
+  ]
+}

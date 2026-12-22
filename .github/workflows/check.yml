@@ -1,0 +1,25 @@
+name: 路线投稿检查
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          path: base
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          path: incoming
+      - name: 使用主分支的校验程序检查投稿
+        env:
+          SUBMITTER: ${{ github.event.pull_request.user.login }}
+        run: python3 -I base/tools/check.py --root incoming --author "$SUBMITTER"
