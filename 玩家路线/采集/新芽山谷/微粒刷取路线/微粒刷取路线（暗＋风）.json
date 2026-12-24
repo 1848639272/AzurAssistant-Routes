@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 5,
+  "autoPickup": true,
+  "name": "微粒刷取路线（暗＋风）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "雾叶密林·星脉节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-mist-woods",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2553.01,
+        "y": 4162.14
+      }
+    },
+    {
+      "name": "雷灵偶",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2577.5,
+      "y": 4112.1,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2674.01,
+      "y": 4032.89,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2785.45,
+      "y": 4137.99,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2888.38,
+      "y": 4104.63,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2914.74,
+      "y": 3991.25,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2892.93,
+      "y": 3827.85,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2777.92,
+      "y": 3727.12,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2883.02,
+      "y": 3619.24,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2872.22,
+      "y": 3483.69,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    }
+  ],
+  "markKibo": true,
+  "autoCombat": true,
+  "characterSwitchEnabled": true,
+  "characterSwitchSeconds": 10
+}

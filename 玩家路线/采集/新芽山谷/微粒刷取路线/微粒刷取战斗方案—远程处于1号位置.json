@@ -1,0 +1,30 @@
+{
+  "Name": "\u5FAE\u7C92\u5237\u53D6\u6218\u6597\u65B9\u6848\u2014\u8FDC\u7A0B\u5904\u4E8E1\u53F7\u4F4D\u7F6E",
+  "Steps": [
+    {
+      "Action": "Slot1",
+      "DelayMs": 200
+    },
+    {
+      "Action": "E",
+      "DelayMs": 200
+    },
+    {
+      "Action": "Q",
+      "DelayMs": 200
+    },
+    {
+      "Action": "Attack",
+      "DelayMs": 200
+    },
+    {
+      "Action": "HeavyAttack",
+      "DelayMs": 100
+    },
+    {
+      "Action": "R",
+      "DelayMs": 100
+    }
+  ],
+  "Version": 1
+}
