@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 4,
+  "autoPickup": true,
+  "name": "每日随机宝箱—12（2个点位）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "日渡尘影·日渡塔遗迹",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-sun-tower",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 6277.85,
+        "y": 3871.03
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6256.53,
+      "y": 3866.56,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6236.39,
+      "y": 3700.43,
+      "facingDegrees": 122
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6249.33,
+      "y": 3704.46,
+      "facingDegrees": 137
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 27 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 27
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6482.84,
+      "y": 3903.65,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6470.1,
+      "y": 3902.1,
+      "facingDegrees": 0
+    }
+  ]
+}

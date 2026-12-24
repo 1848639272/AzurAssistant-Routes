@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 4,
+  "autoPickup": true,
+  "name": "每日随机宝箱—2（2个点位）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "灰石遗迹·简易节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-fishing-hut",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2697.72,
+        "y": 5265.95
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2669.38,
+      "y": 5286.05,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2635.93,
+      "y": 5330.72,
+      "facingDegrees": 0
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2637.71,
+      "y": 5344.54,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2630.61,
+      "y": 5331.38,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 3.5 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 3.5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2218.53,
+      "y": 5316.4,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2215.19,
+      "y": 5326.52,
+      "facingDegrees": 0
+    }
+  ],
+  "description": "注意：一号放置飞行奇波，建议使用森彩灵蝶（大蝴蝶）",
+  "markKibo": true,
+  "autoCombat": true
+}
