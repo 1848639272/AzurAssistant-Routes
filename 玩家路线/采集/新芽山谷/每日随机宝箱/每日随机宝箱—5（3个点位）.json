@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 4,
+  "autoPickup": true,
+  "name": "每日随机宝箱—5（3个点位）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "残迹深涧·简易节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-deep-ravine",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 3926.11,
+        "y": 6205.29
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4052.09,
+      "y": 6331.24,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4021.1,
+      "y": 6362.2,
+      "facingDegrees": 52
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4000.3,
+      "y": 6642.7,
+      "facingDegrees": 290.1
+    },
+    {
+      "name": "上升 3 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 3
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4040.2,
+      "y": 6770,
+      "facingDegrees": 32
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4038.18,
+      "y": 6803.43,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 4 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 4
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4374.08,
+      "y": 6627.66,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "宝箱怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4383.31,
+      "y": 6619.37,
+      "facingDegrees": 0
+    },
+    {
+      "name": "普攻",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "attack"
+      }
+    },
+    {
+      "name": "普攻",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "attack"
+      }
+    }
+  ],
+  "description": "需要将飞行奇波（测试使用森彩灵蝶），放置在1号的坐骑栏位，建议使用小型的飞行奇波，大型的飞行奇波会导致体型过大，部分路线可以会被遮挡住路程？\n建议每日循坏一次即可，失败选择重试一次!",
+  "markKibo": true,
+  "autoCombat": true
+}
