@@ -116,8 +116,8 @@
         "floor": 0,
         "coordinateVersion": "map-pixel-v1"
       },
-      "x": 6257.95,
-      "y": 5223.49,
+      "x": 6264.88,
+      "y": 5207.88,
       "facingDegrees": 0
     },
     {
@@ -164,5 +164,8 @@
       "y": 5255.86,
       "facingDegrees": 0
     }
-  ]
+  ],
+  "description": "需要将飞行奇波（测试使用森彩灵蝶），放置在1号的坐骑栏位，建议使用小型的飞行奇波，大型的飞行奇波会导致体型过大，部分路线可以会被遮挡住路程？\n建议每日循坏一次即可，失败选择重试一次!",
+  "markKibo": true,
+  "autoCombat": true
 }
