@@ -13,7 +13,7 @@ MAPS = {
     "100000": ("新芽山谷", "map-pixel-v1", 8192),
     "101000": ("弗利斯城邦", "map-pixel-v1", 8192),
 }
-PLAYER = re.compile(r"玩家路线/(采集|扫图|测试)/([a-zA-Z0-9-]{1,39})/([^/\\:<>\"|?*\x00-\x1f]{1,100})\.json")
+PLAYER = re.compile(r"(采集|扫图|测试)/([a-zA-Z0-9-]{1,39})/([^/\\:<>\"|?*\x00-\x1f]{1,100})\.json")
 LIMIT = 2 * 1024 * 1024
 
 
@@ -121,7 +121,8 @@ def validate(route, official):
 
 def build(root):
     found, names, tracks = [], set(), set()
-    for section in ("助手内置", "玩家路线"):
+    require(not (root / "玩家路线").exists(), "请将旧投稿迁移到顶层的采集、扫图或测试目录")
+    for section in ("助手内置", "采集", "扫图", "测试"):
         base = root / section
         require(base.is_dir() and not base.is_symlink(), "缺少路线目录或目录为链接")
         for file in sorted(base.rglob("*"), key=lambda f: f.relative_to(root).as_posix()):

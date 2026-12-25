@@ -2,44 +2,54 @@
   "schemaVersion": 1,
   "routes": [
     {
-      "name": "【内置】夏露露村-采集测试",
-      "description": "这是一条助手内置的夏露露村所有采集点测试路线，预估耗时10min",
+      "name": "【内置】夏露露村-采集",
+      "description": "覆盖全村采集点，默认开启自动采集，约 10 分钟。",
       "map": "夏露露村",
       "category": "助手内置",
       "author": "AzurAssistant",
       "steps": 62,
-      "path": "助手内置/【内置】夏露露村-采集测试-816f2d3b.json",
-      "sha256": "656fb347df84ad2c8b39a23a28fcdbab5a3191a60703ae87aeb8990770e421c7"
+      "path": "助手内置/【内置】夏露露村-采集-816f2d3b.json",
+      "sha256": "500a3a9e52ae7802ac907b1b66f507b9fe67a4f77c3ee4e64daebd2f87cdc926"
     },
     {
-      "name": "【内置】弗利斯城邦-特殊奇波扫图测试",
-      "description": "这是一条城邦扫描特殊奇波的扫图测试路线，需要提前将坐骑1号栏换成蝴蝶，耗时预估50min。扫描到特殊奇波会截图保存。",
+      "name": "【内置】弗利斯城邦-特殊奇波扫图",
+      "description": "全图扫描特殊奇波，发现后自动截图。1 号坐骑推荐蝴蝶，约 50 分钟。",
       "map": "弗利斯城邦",
       "category": "助手内置",
       "author": "AzurAssistant",
       "steps": 153,
-      "path": "助手内置/【内置】弗利斯城邦-特殊奇波扫图测试-7412284e.json",
-      "sha256": "b11c234c17ce9a91416c162a992cb60b43ae0594c163d4fa55ab0cafa2a1c13a"
+      "path": "助手内置/【内置】弗利斯城邦-特殊奇波扫图-7412284e.json",
+      "sha256": "3c83a6bb005a9fed93137ac39fe3f53210f1bc94cd15e9da8f9f06c0a8cd977b"
     },
     {
-      "name": "【内置】弗利斯城邦-采蛋测试",
-      "description": "这是一条内置的弗利斯城邦的采蛋测试路线，期间默认打开特殊奇波扫描，注意1号坐骑放蝴蝶，预计时长60分钟",
+      "name": "【内置】弗利斯城邦-采蛋",
+      "description": "覆盖 53 个采蛋点，默认开启采集和特殊奇波扫描。1 号坐骑推荐蝴蝶，约 60 分钟。",
       "map": "弗利斯城邦",
       "category": "助手内置",
       "author": "AzurAssistant",
       "steps": 329,
-      "path": "助手内置/【内置】弗利斯城邦-采蛋测试-3f28f8e9.json",
-      "sha256": "c34f91a63001fb1643911bbaa056a5b66fac3e74a9b51b10104a1348521e4e54"
+      "path": "助手内置/【内置】弗利斯城邦-采蛋-3f28f8e9.json",
+      "sha256": "88592b47a61e283e807f42f5fa404347fb2998e84b552d591fb769e0be6a254a"
     },
     {
-      "name": "【内置】新芽山谷-特殊奇波扫图测试",
-      "description": "这是一条新芽山谷扫描特殊奇波的扫图测试路线，需要提前将坐骑1号栏换成蝴蝶，耗时预估30min。扫描到特殊奇波会截图保存在logs文件夹内。",
+      "name": "【内置】新芽山谷-每日随机宝箱",
+      "description": "覆盖 45 个随机宝箱点。默认开启自动采集和特殊奇波截图，关闭自动战斗。1 号坐骑推荐蝴蝶。纯跑图约 50 分钟，采集耗时另计。",
+      "map": "新芽山谷",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 281,
+      "path": "助手内置/【内置】新芽山谷-每日随机宝箱-7a08b1e8.json",
+      "sha256": "fe7ff4bafb5b5fa4cbc88e3aea9981182551652e1695fc04e7f9031c8d2569fb"
+    },
+    {
+      "name": "【内置】新芽山谷-特殊奇波扫图",
+      "description": "全图扫描特殊奇波，发现后自动截图。1 号坐骑推荐蝴蝶，约 30 分钟。",
       "map": "新芽山谷",
       "category": "助手内置",
       "author": "AzurAssistant",
       "steps": 113,
-      "path": "助手内置/【内置】新芽山谷-特殊奇波扫图测试-c3509736.json",
-      "sha256": "bf10ce297a1e8fc5ab3f4d888d83d4ddb23c5f50b26ee8cdf0eaf1829070b19c"
+      "path": "助手内置/【内置】新芽山谷-特殊奇波扫图-c3509736.json",
+      "sha256": "560ad85266d5ca2001c2942a83dba4c5ca658022fbcc1dd7e42724c0130bfd59"
     }
   ]
 }
