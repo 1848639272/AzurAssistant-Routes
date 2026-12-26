@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 5,
+  "autoPickup": true,
+  "name": "微粒刷取路线（暗1）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "雾叶密林·星脉节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-mist-woods",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2553.01,
+        "y": 4162.14
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 3 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 3
+      }
+    },
+    {
+      "name": "电音花",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2310.32,
+      "y": 3813.79,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "雷灵朵",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2292.98,
+      "y": 3900.51,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "雷灵朵",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2267.94,
+      "y": 3981.47,
+      "facingDegrees": 0
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    },
+    {
+      "name": "雷灵苞",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2259.22,
+      "y": 4079.43,
+      "facingDegrees": 119
+    },
+    {
+      "name": "索敌清怪",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "seek-and-clear"
+      }
+    }
+  ],
+  "markKibo": true,
+  "autoCombat": true,
+  "characterSwitchEnabled": true,
+  "characterSwitchSeconds": 10
+}

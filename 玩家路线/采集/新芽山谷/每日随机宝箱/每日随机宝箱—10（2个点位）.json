@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 4,
+  "autoPickup": true,
+  "name": "每日随机宝箱—10（2个点位）",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "缘岩山地·星脉节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-rock-highlands",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 5758.89,
+        "y": 4378.02
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5875,
+      "y": 4351.4,
+      "facingDegrees": 60.10000000000002
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5970.6,
+      "y": 4447.4,
+      "facingDegrees": 330
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6096.6,
+      "y": 4488.4,
+      "facingDegrees": 340
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6292.4,
+      "y": 4397.4,
+      "facingDegrees": 66
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 1.5 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 1.5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6379.2,
+      "y": 4498.4,
+      "facingDegrees": 196.10000000000002
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6411.91,
+      "y": 4483.64,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2.5 秒",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2.5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6559.2,
+      "y": 4520.2,
+      "facingDegrees": 101.89999999999998
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "每日随机宝箱",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6552.16,
+      "y": 4496.9,
+      "facingDegrees": 0
+    }
+  ],
+  "description": "需要将飞行奇波（测试使用森彩灵蝶），放置在1号的坐骑栏位，建议使用小型的飞行奇波，大型的飞行奇波会导致体型过大，部分路线可以会被遮挡住路程？\n建议每日循坏一次即可，失败选择重试一次!",
+  "markKibo": true,
+  "autoCombat": true
+}
