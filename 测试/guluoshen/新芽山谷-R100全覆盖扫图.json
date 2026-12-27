@@ -1,0 +1,4766 @@
+{
+  "schemaVersion": 5,
+  "name": "新芽山谷 · R100 全覆盖扫图（手动调高验证版）",
+  "description": "雾叶密林·星脉节点传送起步，飞行坐骑槽1，每3秒切人，标记奇波和蛋。按平面半径100米设计，起飞及翻山须手动调高，注意撞山和漏标。",
+  "map": {
+    "id": "100000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "markKibo": true,
+  "markEggs": true,
+  "characterSwitchEnabled": true,
+  "characterSwitchSeconds": 3,
+  "points": [
+    {
+      "name": "雾叶密林·星脉节点",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "valley-mist-woods",
+      "landing": {
+        "map": {
+          "id": "100000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2553.01,
+        "y": 4162.14
+      }
+    },
+    {
+      "name": "上坐骑·飞行",
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "起点",
+      "x": 2518.2368181818183,
+      "y": 4175.947272727273,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.3436208850009
+    },
+    {
+      "name": "途径点 1",
+      "x": 2483.4636363636364,
+      "y": 4189.754545454546,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500123
+    },
+    {
+      "name": "途径点 2",
+      "x": 2413.917272727273,
+      "y": 4217.369090909091,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 3",
+      "x": 2344.370909090909,
+      "y": 4244.983636363637,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 4",
+      "x": 2274.824545454546,
+      "y": 4272.598181818182,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 5",
+      "x": 2205.278181818182,
+      "y": 4300.2127272727275,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.3436208850012
+    },
+    {
+      "name": "途径点 6",
+      "x": 2135.731818181818,
+      "y": 4327.827272727272,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.3436208850012
+    },
+    {
+      "name": "途径点 7",
+      "x": 2066.1854545454544,
+      "y": 4355.441818181818,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 8",
+      "x": 1996.639090909091,
+      "y": 4383.056363636363,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 9",
+      "x": 1927.0927272727272,
+      "y": 4410.670909090909,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 10",
+      "x": 1857.5463636363638,
+      "y": 4438.285454545454,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 248.34362088500114
+    },
+    {
+      "name": "途径点 11",
+      "x": 1788,
+      "y": 4465.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 281.02286694073484
+    },
+    {
+      "name": "途径点 12",
+      "x": 1734.4142857142858,
+      "y": 4414.299999999999,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.91848873333464
+    },
+    {
+      "name": "途径点 13",
+      "x": 1680.8285714285714,
+      "y": 4362.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.91848873333464
+    },
+    {
+      "name": "途径点 14",
+      "x": 1627.2428571428572,
+      "y": 4311.099999999999,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.91848873333464
+    },
+    {
+      "name": "途径点 15",
+      "x": 1573.6571428571428,
+      "y": 4259.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.91848873333464
+    },
+    {
+      "name": "途径点 16",
+      "x": 1520.0714285714287,
+      "y": 4207.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.9184887333347
+    },
+    {
+      "name": "途径点 17",
+      "x": 1466.4857142857145,
+      "y": 4156.3,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 313.91848873333464
+    },
+    {
+      "name": "途径点 18",
+      "x": 1412.9,
+      "y": 4104.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 356.0828655579563
+    },
+    {
+      "name": "途径点 19",
+      "x": 1458.9428571428573,
+      "y": 4046.142857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428335
+    },
+    {
+      "name": "途径点 20",
+      "x": 1504.9857142857143,
+      "y": 3987.5857142857144,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428335
+    },
+    {
+      "name": "途径点 21",
+      "x": 1551.0285714285715,
+      "y": 3929.0285714285715,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428329
+    },
+    {
+      "name": "途径点 22",
+      "x": 1597.0714285714287,
+      "y": 3870.4714285714285,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428329
+    },
+    {
+      "name": "途径点 23",
+      "x": 1643.1142857142859,
+      "y": 3811.9142857142856,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428335
+    },
+    {
+      "name": "途径点 24",
+      "x": 1689.1571428571428,
+      "y": 3753.357142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 38.17759260428335
+    },
+    {
+      "name": "途径点 25",
+      "x": 1735.2,
+      "y": 3694.8,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.0348960949911
+    },
+    {
+      "name": "途径点 26",
+      "x": 1809.942857142857,
+      "y": 3689.2285714285717,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925282
+    },
+    {
+      "name": "途径点 27",
+      "x": 1884.6857142857143,
+      "y": 3683.657142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925288
+    },
+    {
+      "name": "途径点 28",
+      "x": 1959.4285714285716,
+      "y": 3678.0857142857144,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925299
+    },
+    {
+      "name": "途径点 29",
+      "x": 2034.1714285714286,
+      "y": 3672.514285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925299
+    },
+    {
+      "name": "途径点 30",
+      "x": 2108.9142857142856,
+      "y": 3666.9428571428575,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925282
+    },
+    {
+      "name": "途径点 31",
+      "x": 2183.657142857143,
+      "y": 3661.3714285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925288
+    },
+    {
+      "name": "途径点 32",
+      "x": 2258.4,
+      "y": 3655.8,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925299
+    },
+    {
+      "name": "途径点 33",
+      "x": 2333.142857142857,
+      "y": 3650.2285714285717,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925282
+    },
+    {
+      "name": "途径点 34",
+      "x": 2407.885714285714,
+      "y": 3644.657142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925288
+    },
+    {
+      "name": "途径点 35",
+      "x": 2482.6285714285714,
+      "y": 3639.0857142857144,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925299
+    },
+    {
+      "name": "途径点 36",
+      "x": 2557.3714285714286,
+      "y": 3633.514285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925299
+    },
+    {
+      "name": "途径点 37",
+      "x": 2632.114285714286,
+      "y": 3627.9428571428575,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925282
+    },
+    {
+      "name": "途径点 38",
+      "x": 2706.8571428571427,
+      "y": 3622.3714285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.73698301925282
+    },
+    {
+      "name": "途径点 39",
+      "x": 2781.6,
+      "y": 3616.8,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 139.47613566291648
+    },
+    {
+      "name": "途径点 40",
+      "x": 2764.7384615384613,
+      "y": 3690.0846153846155,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 41",
+      "x": 2747.876923076923,
+      "y": 3763.369230769231,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 42",
+      "x": 2731.0153846153844,
+      "y": 3836.653846153846,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 43",
+      "x": 2714.153846153846,
+      "y": 3909.9384615384615,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 44",
+      "x": 2697.2923076923075,
+      "y": 3983.223076923077,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 45",
+      "x": 2680.4307692307693,
+      "y": 4056.507692307692,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 46",
+      "x": 2663.5692307692307,
+      "y": 4129.792307692308,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 47",
+      "x": 2646.7076923076925,
+      "y": 4203.076923076923,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 48",
+      "x": 2629.846153846154,
+      "y": 4276.361538461539,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 49",
+      "x": 2612.9846153846156,
+      "y": 4349.6461538461535,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960145
+    },
+    {
+      "name": "途径点 50",
+      "x": 2596.123076923077,
+      "y": 4422.930769230769,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960136
+    },
+    {
+      "name": "途径点 51",
+      "x": 2579.2615384615387,
+      "y": 4496.215384615385,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.95727681960136
+    },
+    {
+      "name": "途径点 52",
+      "x": 2570.8307692307694,
+      "y": 4532.857692307693,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 192.9572768196017
+    },
+    {
+      "name": "途径点 53",
+      "x": 2562.4,
+      "y": 4569.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 199.7777798254417
+    },
+    {
+      "name": "途径点 54",
+      "x": 2534.857142857143,
+      "y": 4632.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 55",
+      "x": 2507.3142857142857,
+      "y": 4696.3,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 56",
+      "x": 2479.7714285714287,
+      "y": 4759.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 57",
+      "x": 2452.2285714285713,
+      "y": 4823.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 58",
+      "x": 2424.6857142857143,
+      "y": 4886.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 59",
+      "x": 2397.142857142857,
+      "y": 4949.900000000001,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 203.48156872486715
+    },
+    {
+      "name": "途径点 60",
+      "x": 2369.6,
+      "y": 5013.3,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 146.54446939802017
+    },
+    {
+      "name": "途径点 61",
+      "x": 2446.259090909091,
+      "y": 5024.231818181818,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 62",
+      "x": 2522.918181818182,
+      "y": 5035.163636363636,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 63",
+      "x": 2599.5772727272724,
+      "y": 5046.095454545455,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 64",
+      "x": 2676.2363636363634,
+      "y": 5057.027272727273,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 65",
+      "x": 2752.8954545454544,
+      "y": 5067.959090909091,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 66",
+      "x": 2829.5545454545454,
+      "y": 5078.890909090909,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 67",
+      "x": 2906.2136363636364,
+      "y": 5089.822727272727,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 68",
+      "x": 2982.8727272727274,
+      "y": 5100.754545454545,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 69",
+      "x": 3059.531818181818,
+      "y": 5111.686363636364,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 70",
+      "x": 3136.190909090909,
+      "y": 5122.618181818182,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 71",
+      "x": 3212.85,
+      "y": 5133.55,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 72",
+      "x": 3289.509090909091,
+      "y": 5144.481818181818,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 73",
+      "x": 3366.168181818182,
+      "y": 5155.413636363636,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 74",
+      "x": 3442.8272727272724,
+      "y": 5166.345454545455,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 75",
+      "x": 3519.4863636363634,
+      "y": 5177.277272727273,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 76",
+      "x": 3596.1454545454544,
+      "y": 5188.209090909091,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 77",
+      "x": 3672.8045454545454,
+      "y": 5199.140909090909,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 78",
+      "x": 3749.4636363636364,
+      "y": 5210.072727272727,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 79",
+      "x": 3826.1227272727274,
+      "y": 5221.004545454545,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 80",
+      "x": 3902.7818181818184,
+      "y": 5231.936363636364,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.11583310834965
+    },
+    {
+      "name": "途径点 81",
+      "x": 3979.440909090909,
+      "y": 5242.868181818182,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 98.1158331083493
+    },
+    {
+      "name": "途径点 82",
+      "x": 4056.1,
+      "y": 5253.8,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 140.6029577402627
+    },
+    {
+      "name": "途径点 83",
+      "x": 4044.4571428571426,
+      "y": 5322.028571428572,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 84",
+      "x": 4032.8142857142857,
+      "y": 5390.257142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 85",
+      "x": 4021.1714285714284,
+      "y": 5458.4857142857145,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 86",
+      "x": 4009.5285714285715,
+      "y": 5526.714285714285,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 87",
+      "x": 3997.885714285714,
+      "y": 5594.942857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 88",
+      "x": 3986.2428571428572,
+      "y": 5663.171428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 189.68395317700023
+    },
+    {
+      "name": "途径点 89",
+      "x": 3974.6,
+      "y": 5731.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 227.21447984550912
+    },
+    {
+      "name": "途径点 90",
+      "x": 3901.057142857143,
+      "y": 5742.0142857142855,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 91",
+      "x": 3827.5142857142855,
+      "y": 5752.628571428571,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 92",
+      "x": 3753.9714285714285,
+      "y": 5763.242857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.787332208714
+    },
+    {
+      "name": "途径点 93",
+      "x": 3680.4285714285716,
+      "y": 5773.857142857142,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.787332208714
+    },
+    {
+      "name": "途径点 94",
+      "x": 3606.885714285714,
+      "y": 5784.471428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 95",
+      "x": 3533.342857142857,
+      "y": 5795.085714285714,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087136
+    },
+    {
+      "name": "途径点 96",
+      "x": 3459.8,
+      "y": 5805.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 97",
+      "x": 3386.2571428571428,
+      "y": 5816.314285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 98",
+      "x": 3312.714285714286,
+      "y": 5826.928571428572,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 99",
+      "x": 3239.1714285714284,
+      "y": 5837.542857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.787332208714
+    },
+    {
+      "name": "途径点 100",
+      "x": 3165.6285714285714,
+      "y": 5848.157142857142,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.787332208714
+    },
+    {
+      "name": "途径点 101",
+      "x": 3092.0857142857144,
+      "y": 5858.771428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 102",
+      "x": 3018.542857142857,
+      "y": 5869.385714285714,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 261.7873322087137
+    },
+    {
+      "name": "途径点 103",
+      "x": 2945,
+      "y": 5880,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 207.07942565001608
+    },
+    {
+      "name": "途径点 104",
+      "x": 2977.7238095238095,
+      "y": 5949.22380952381,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 105",
+      "x": 3010.447619047619,
+      "y": 6018.447619047619,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 106",
+      "x": 3043.1714285714284,
+      "y": 6087.671428571429,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906902
+    },
+    {
+      "name": "途径点 107",
+      "x": 3075.8952380952383,
+      "y": 6156.895238095238,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906902
+    },
+    {
+      "name": "途径点 108",
+      "x": 3108.6190476190477,
+      "y": 6226.119047619048,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 109",
+      "x": 3141.342857142857,
+      "y": 6295.342857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 110",
+      "x": 3174.0666666666666,
+      "y": 6364.566666666667,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906937
+    },
+    {
+      "name": "途径点 111",
+      "x": 3206.790476190476,
+      "y": 6433.7904761904765,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 112",
+      "x": 3239.5142857142855,
+      "y": 6503.0142857142855,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 113",
+      "x": 3272.238095238095,
+      "y": 6572.238095238095,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906902
+    },
+    {
+      "name": "途径点 114",
+      "x": 3304.961904761905,
+      "y": 6641.461904761904,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906902
+    },
+    {
+      "name": "途径点 115",
+      "x": 3337.6857142857143,
+      "y": 6710.685714285714,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 116",
+      "x": 3370.4095238095238,
+      "y": 6779.909523809523,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 117",
+      "x": 3403.133333333333,
+      "y": 6849.133333333333,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906937
+    },
+    {
+      "name": "途径点 118",
+      "x": 3435.8571428571427,
+      "y": 6918.357142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 119",
+      "x": 3468.580952380952,
+      "y": 6987.580952380952,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906902
+    },
+    {
+      "name": "途径点 120",
+      "x": 3501.304761904762,
+      "y": 7056.804761904762,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 121",
+      "x": 3534.028571428571,
+      "y": 7126.028571428571,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 122",
+      "x": 3566.752380952381,
+      "y": 7195.252380952381,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 123",
+      "x": 3599.4761904761904,
+      "y": 7264.476190476191,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 154.69873851906914
+    },
+    {
+      "name": "途径点 124",
+      "x": 3632.2,
+      "y": 7333.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 90.45990260697198
+    },
+    {
+      "name": "途径点 125",
+      "x": 3663.1749999999997,
+      "y": 7264.9875,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.26543933421584
+    },
+    {
+      "name": "途径点 126",
+      "x": 3694.1499999999996,
+      "y": 7196.275,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.265439334216012
+    },
+    {
+      "name": "途径点 127",
+      "x": 3725.125,
+      "y": 7127.5625,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.265439334216126
+    },
+    {
+      "name": "途径点 128",
+      "x": 3756.1,
+      "y": 7058.85,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.26543933421584
+    },
+    {
+      "name": "途径点 129",
+      "x": 3787.075,
+      "y": 6990.1375,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.265439334216012
+    },
+    {
+      "name": "途径点 130",
+      "x": 3818.05,
+      "y": 6921.425,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.265439334216012
+    },
+    {
+      "name": "途径点 131",
+      "x": 3849.025,
+      "y": 6852.7125,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.26543933421567
+    },
+    {
+      "name": "途径点 132",
+      "x": 3864.5125,
+      "y": 6818.35625,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 24.265439334215955
+    },
+    {
+      "name": "途径点 133",
+      "x": 3880,
+      "y": 6784,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 32.257425592878974
+    },
+    {
+      "name": "途径点 134",
+      "x": 3925.2,
+      "y": 6722.2,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.18142350614971
+    },
+    {
+      "name": "途径点 135",
+      "x": 3970.4,
+      "y": 6660.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 47.664613235610204
+    },
+    {
+      "name": "途径点 136",
+      "x": 4035.656,
+      "y": 6621.567999999999,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805456996
+    },
+    {
+      "name": "途径点 137",
+      "x": 4100.912,
+      "y": 6582.736,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 138",
+      "x": 4166.168,
+      "y": 6543.9039999999995,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 139",
+      "x": 4231.424,
+      "y": 6505.072,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545705
+    },
+    {
+      "name": "途径点 140",
+      "x": 4296.68,
+      "y": 6466.24,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.2443198054566
+    },
+    {
+      "name": "途径点 141",
+      "x": 4361.936,
+      "y": 6427.407999999999,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 142",
+      "x": 4427.192,
+      "y": 6388.576,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545705
+    },
+    {
+      "name": "途径点 143",
+      "x": 4492.448,
+      "y": 6349.744,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805456655
+    },
+    {
+      "name": "途径点 144",
+      "x": 4525.076,
+      "y": 6330.3279999999995,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805456996
+    },
+    {
+      "name": "途径点 145",
+      "x": 4557.704,
+      "y": 6310.912,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545705
+    },
+    {
+      "name": "途径点 146",
+      "x": 4622.96,
+      "y": 6272.08,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545677
+    },
+    {
+      "name": "途径点 147",
+      "x": 4688.216,
+      "y": 6233.248,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 148",
+      "x": 4753.472,
+      "y": 6194.416,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 149",
+      "x": 4818.728,
+      "y": 6155.584,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805456655
+    },
+    {
+      "name": "途径点 150",
+      "x": 4851.356,
+      "y": 6136.168,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545705
+    },
+    {
+      "name": "途径点 151",
+      "x": 4867.67,
+      "y": 6126.46,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545751
+    },
+    {
+      "name": "途径点 152",
+      "x": 4875.827,
+      "y": 6121.606,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805458304
+    },
+    {
+      "name": "途径点 153",
+      "x": 4883.984,
+      "y": 6116.752,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 48.663090366073675
+    },
+    {
+      "name": "途径点 154",
+      "x": 4889.119114722908,
+      "y": 6109.913411886024,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.902987060160854
+    },
+    {
+      "name": "途径点 155",
+      "x": 4894.254229445816,
+      "y": 6103.074823772048,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.90298706016267
+    },
+    {
+      "name": "途径点 156",
+      "x": 4899.389344168724,
+      "y": 6096.2362356580725,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.902987060160854
+    },
+    {
+      "name": "途径点 157",
+      "x": 4904.524458891632,
+      "y": 6089.397647544096,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.902987060161195
+    },
+    {
+      "name": "途径点 158",
+      "x": 4925.064917783264,
+      "y": 6062.043295088192,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.90298706016188
+    },
+    {
+      "name": "途径点 159",
+      "x": 4966.145835566528,
+      "y": 6007.334590176384,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 36.90298706016159
+    },
+    {
+      "name": "途径点 160",
+      "x": 5007.226753349792,
+      "y": 5952.625885264576,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.2443198054566
+    },
+    {
+      "name": "途径点 161",
+      "x": 5074.9058355665275,
+      "y": 5942.614590176384,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075155
+    },
+    {
+      "name": "途径点 162",
+      "x": 5083.36572084362,
+      "y": 5941.363178290359,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075223
+    },
+    {
+      "name": "途径点 163",
+      "x": 5091.825606120712,
+      "y": 5940.111766404336,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075519
+    },
+    {
+      "name": "途径点 164",
+      "x": 5100.285491397804,
+      "y": 5938.860354518312,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075479
+    },
+    {
+      "name": "途径点 165",
+      "x": 5108.745376674896,
+      "y": 5937.608942632289,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075433
+    },
+    {
+      "name": "途径点 166",
+      "x": 5117.205261951987,
+      "y": 5936.357530746265,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075177
+    },
+    {
+      "name": "途径点 167",
+      "x": 5125.66514722908,
+      "y": 5935.106118860241,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.5856525507512
+    },
+    {
+      "name": "途径点 168",
+      "x": 5142.584917783264,
+      "y": 5932.603295088193,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 81.58565255075195
+    },
+    {
+      "name": "途径点 169",
+      "x": 5210.264,
+      "y": 5922.592000000001,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.8255492448402
+    },
+    {
+      "name": "途径点 170",
+      "x": 5275.52,
+      "y": 5883.76,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.2443198054566
+    },
+    {
+      "name": "途径点 171",
+      "x": 5340.776,
+      "y": 5844.928,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545677
+    },
+    {
+      "name": "途径点 172",
+      "x": 5357.09,
+      "y": 5835.22,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805458304
+    },
+    {
+      "name": "途径点 173",
+      "x": 5373.404,
+      "y": 5825.512000000001,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545705
+    },
+    {
+      "name": "途径点 174",
+      "x": 5406.032,
+      "y": 5806.0960000000005,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.244319805456655
+    },
+    {
+      "name": "途径点 175",
+      "x": 5471.2880000000005,
+      "y": 5767.264,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 176",
+      "x": 5536.544,
+      "y": 5728.432000000001,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 59.24431980545688
+    },
+    {
+      "name": "途径点 177",
+      "x": 5601.8,
+      "y": 5689.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 0.6983184344422284
+    },
+    {
+      "name": "途径点 178",
+      "x": 5537.45,
+      "y": 5654.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 179",
+      "x": 5473.1,
+      "y": 5618.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 180",
+      "x": 5408.75,
+      "y": 5583.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.88422793582043
+    },
+    {
+      "name": "途径点 181",
+      "x": 5344.4,
+      "y": 5547.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 182",
+      "x": 5280.05,
+      "y": 5512.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 183",
+      "x": 5215.7,
+      "y": 5476.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 184",
+      "x": 5151.35,
+      "y": 5441.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 298.8842279358206
+    },
+    {
+      "name": "途径点 185",
+      "x": 5087,
+      "y": 5405.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 303.6487959099173
+    },
+    {
+      "name": "途径点 186",
+      "x": 5028.483333333334,
+      "y": 5359.316666666667,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 308.3419791538309
+    },
+    {
+      "name": "途径点 187",
+      "x": 4969.966666666666,
+      "y": 5313.033333333334,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 308.3419791538309
+    },
+    {
+      "name": "途径点 188",
+      "x": 4911.45,
+      "y": 5266.75,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 308.34197915383135
+    },
+    {
+      "name": "途径点 189",
+      "x": 4852.933333333333,
+      "y": 5220.466666666666,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 308.3419791538309
+    },
+    {
+      "name": "途径点 190",
+      "x": 4794.416666666666,
+      "y": 5174.183333333333,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 308.3419791538309
+    },
+    {
+      "name": "途径点 191",
+      "x": 4735.9,
+      "y": 5127.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 10.621700829059364
+    },
+    {
+      "name": "途径点 192",
+      "x": 4808.16,
+      "y": 5100.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 193",
+      "x": 4880.42,
+      "y": 5073.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257296
+    },
+    {
+      "name": "途径点 194",
+      "x": 4952.679999999999,
+      "y": 5046.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257296
+    },
+    {
+      "name": "途径点 195",
+      "x": 5024.94,
+      "y": 5019.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 196",
+      "x": 5097.2,
+      "y": 4992.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 197",
+      "x": 5169.46,
+      "y": 4965.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 198",
+      "x": 5241.72,
+      "y": 4938.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257296
+    },
+    {
+      "name": "途径点 199",
+      "x": 5313.98,
+      "y": 4911.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257296
+    },
+    {
+      "name": "途径点 200",
+      "x": 5386.24,
+      "y": 4884.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 201",
+      "x": 5458.5,
+      "y": 4857.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 202",
+      "x": 5530.76,
+      "y": 4830.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 203",
+      "x": 5603.02,
+      "y": 4803.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.5117624625729
+    },
+    {
+      "name": "途径点 204",
+      "x": 5639.15,
+      "y": 4790.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257279
+    },
+    {
+      "name": "途径点 205",
+      "x": 5675.28,
+      "y": 4776.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 206",
+      "x": 5747.54,
+      "y": 4749.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 207",
+      "x": 5819.8,
+      "y": 4722.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 208",
+      "x": 5855.93,
+      "y": 4709.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 209",
+      "x": 5892.06,
+      "y": 4695.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257313
+    },
+    {
+      "name": "途径点 210",
+      "x": 5901.092500000001,
+      "y": 4692.525,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257256
+    },
+    {
+      "name": "途径点 211",
+      "x": 5910.125,
+      "y": 4689.15,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257256
+    },
+    {
+      "name": "途径点 212",
+      "x": 5919.1575,
+      "y": 4685.775,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257353
+    },
+    {
+      "name": "途径点 213",
+      "x": 5928.1900000000005,
+      "y": 4682.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257279
+    },
+    {
+      "name": "途径点 214",
+      "x": 5964.32,
+      "y": 4668.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.5117624625729
+    },
+    {
+      "name": "途径点 215",
+      "x": 5982.385,
+      "y": 4662.15,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 216",
+      "x": 6000.45,
+      "y": 4655.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257256
+    },
+    {
+      "name": "途径点 217",
+      "x": 6018.514999999999,
+      "y": 4648.65,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 218",
+      "x": 6036.58,
+      "y": 4641.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257353
+    },
+    {
+      "name": "途径点 219",
+      "x": 6045.6125,
+      "y": 4638.525,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257353
+    },
+    {
+      "name": "途径点 220",
+      "x": 6054.645,
+      "y": 4635.15,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.5117624625729
+    },
+    {
+      "name": "途径点 221",
+      "x": 6072.71,
+      "y": 4628.4,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.5117624625729
+    },
+    {
+      "name": "途径点 222",
+      "x": 6108.84,
+      "y": 4614.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 69.51176246257307
+    },
+    {
+      "name": "途径点 223",
+      "x": 6181.1,
+      "y": 4587.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 25.049151449293163
+    },
+    {
+      "name": "途径点 224",
+      "x": 6148.463178127219,
+      "y": 4530.117783006525,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 330.5411669517467
+    },
+    {
+      "name": "途径点 225",
+      "x": 6115.826356254437,
+      "y": 4472.33556601305,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 330.5411669517465
+    },
+    {
+      "name": "途径点 226",
+      "x": 6099.507945318046,
+      "y": 4443.4444575163125,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 330.54116695174685
+    },
+    {
+      "name": "途径点 227",
+      "x": 6083.189534381656,
+      "y": 4414.553349019576,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 315.9032917930106
+    },
+    {
+      "name": "途径点 228",
+      "x": 6053.81058094349,
+      "y": 4396.283014117618,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.87686719453336
+    },
+    {
+      "name": "途径点 229",
+      "x": 6024.431627505324,
+      "y": 4378.012679215661,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.8768671945336
+    },
+    {
+      "name": "途径点 230",
+      "x": 5965.673720628994,
+      "y": 4341.472009411746,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.87686719453353
+    },
+    {
+      "name": "途径点 231",
+      "x": 5906.915813752662,
+      "y": 4304.9313396078305,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.87686719453353
+    },
+    {
+      "name": "途径点 232",
+      "x": 5848.157906876331,
+      "y": 4268.390669803915,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.87686719453353
+    },
+    {
+      "name": "途径点 233",
+      "x": 5789.4,
+      "y": 4231.85,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 307.30490037694983
+    },
+    {
+      "name": "途径点 234",
+      "x": 5733.442857142857,
+      "y": 4180.9857142857145,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.27041254841686
+    },
+    {
+      "name": "途径点 235",
+      "x": 5677.4857142857145,
+      "y": 4130.121428571429,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.27041254841663
+    },
+    {
+      "name": "途径点 236",
+      "x": 5621.528571428571,
+      "y": 4079.2571428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.2704125484165
+    },
+    {
+      "name": "途径点 237",
+      "x": 5565.571428571428,
+      "y": 4028.3928571428573,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.27041254841674
+    },
+    {
+      "name": "途径点 238",
+      "x": 5509.614285714286,
+      "y": 3977.5285714285715,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.2704125484165
+    },
+    {
+      "name": "途径点 239",
+      "x": 5453.657142857142,
+      "y": 3926.664285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 312.2704125484165
+    },
+    {
+      "name": "途径点 240",
+      "x": 5397.7,
+      "y": 3875.8,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 21.03294943196778
+    },
+    {
+      "name": "途径点 241",
+      "x": 5474.463636363636,
+      "y": 3872.5545454545454,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 242",
+      "x": 5551.227272727273,
+      "y": 3869.309090909091,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 243",
+      "x": 5627.990909090909,
+      "y": 3866.0636363636363,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 244",
+      "x": 5704.754545454545,
+      "y": 3862.818181818182,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 245",
+      "x": 5781.518181818182,
+      "y": 3859.572727272727,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 246",
+      "x": 5858.281818181818,
+      "y": 3856.327272727273,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 247",
+      "x": 5935.045454545455,
+      "y": 3853.081818181818,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790645
+    },
+    {
+      "name": "途径点 248",
+      "x": 5944.640909090909,
+      "y": 3852.676136363636,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790662
+    },
+    {
+      "name": "途径点 249",
+      "x": 5954.236363636364,
+      "y": 3852.2704545454544,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790792
+    },
+    {
+      "name": "途径点 250",
+      "x": 5973.427272727273,
+      "y": 3851.459090909091,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790702
+    },
+    {
+      "name": "途径点 251",
+      "x": 6011.8090909090915,
+      "y": 3849.836363636364,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790662
+    },
+    {
+      "name": "途径点 252",
+      "x": 6088.572727272727,
+      "y": 3846.590909090909,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 253",
+      "x": 6165.336363636364,
+      "y": 3843.3454545454547,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.57905980790679
+    },
+    {
+      "name": "途径点 254",
+      "x": 6242.1,
+      "y": 3840.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 29.849762831721705
+    },
+    {
+      "name": "途径点 255",
+      "x": 6200.833333333334,
+      "y": 3781.4888888888886,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464664
+    },
+    {
+      "name": "途径点 256",
+      "x": 6159.566666666667,
+      "y": 3722.8777777777777,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464664
+    },
+    {
+      "name": "途径点 257",
+      "x": 6118.3,
+      "y": 3664.2666666666664,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464704
+    },
+    {
+      "name": "途径点 258",
+      "x": 6097.666666666667,
+      "y": 3634.9611111111108,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464687
+    },
+    {
+      "name": "途径点 259",
+      "x": 6077.033333333334,
+      "y": 3605.6555555555556,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.8515496446465
+    },
+    {
+      "name": "途径点 260",
+      "x": 6035.766666666666,
+      "y": 3547.0444444444443,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464664
+    },
+    {
+      "name": "途径点 261",
+      "x": 5994.5,
+      "y": 3488.4333333333334,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.8515496446469
+    },
+    {
+      "name": "途径点 262",
+      "x": 5953.233333333334,
+      "y": 3429.822222222222,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464704
+    },
+    {
+      "name": "途径点 263",
+      "x": 5942.916666666667,
+      "y": 3415.1694444444443,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464704
+    },
+    {
+      "name": "途径点 264",
+      "x": 5932.6,
+      "y": 3400.5166666666664,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464584
+    },
+    {
+      "name": "途径点 265",
+      "x": 5922.283333333333,
+      "y": 3385.8638888888886,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464584
+    },
+    {
+      "name": "途径点 266",
+      "x": 5911.966666666666,
+      "y": 3371.2111111111108,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 324.85154964464687
+    },
+    {
+      "name": "途径点 267",
+      "x": 5870.7,
+      "y": 3312.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 320.1961358295634
+    },
+    {
+      "name": "途径点 268",
+      "x": 5827.9,
+      "y": 3270.325,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 314.6464307679294
+    },
+    {
+      "name": "途径点 269",
+      "x": 5785.1,
+      "y": 3228.05,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 314.6464307679294
+    },
+    {
+      "name": "途径点 270",
+      "x": 5742.3,
+      "y": 3185.775,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 314.64643076792925
+    },
+    {
+      "name": "途径点 271",
+      "x": 5699.5,
+      "y": 3143.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 301.6155623320157
+    },
+    {
+      "name": "途径点 272",
+      "x": 5633.24,
+      "y": 3118.64,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.5655209214639
+    },
+    {
+      "name": "途径点 273",
+      "x": 5566.98,
+      "y": 3093.78,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.565520921464
+    },
+    {
+      "name": "途径点 274",
+      "x": 5500.72,
+      "y": 3068.92,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.56552092146416
+    },
+    {
+      "name": "途径点 275",
+      "x": 5434.46,
+      "y": 3044.06,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.565520921464
+    },
+    {
+      "name": "途径点 276",
+      "x": 5368.2,
+      "y": 3019.2,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.5655209214639
+    },
+    {
+      "name": "途径点 277",
+      "x": 5301.94,
+      "y": 2994.34,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.5655209214639
+    },
+    {
+      "name": "途径点 278",
+      "x": 5235.679999999999,
+      "y": 2969.48,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.56552092146416
+    },
+    {
+      "name": "途径点 279",
+      "x": 5169.42,
+      "y": 2944.62,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.565520921464
+    },
+    {
+      "name": "途径点 280",
+      "x": 5103.16,
+      "y": 2919.76,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 290.5655209214639
+    },
+    {
+      "name": "途径点 281",
+      "x": 5036.9,
+      "y": 2894.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 279.8948018721876
+    },
+    {
+      "name": "途径点 282",
+      "x": 4960.243478260869,
+      "y": 2894.830434782609,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 283",
+      "x": 4883.586956521739,
+      "y": 2894.7608695652175,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 284",
+      "x": 4806.930434782608,
+      "y": 2894.691304347826,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 285",
+      "x": 4730.273913043478,
+      "y": 2894.621739130435,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 286",
+      "x": 4653.617391304348,
+      "y": 2894.5521739130436,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 287",
+      "x": 4576.960869565217,
+      "y": 2894.4826086956523,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 288",
+      "x": 4500.304347826087,
+      "y": 2894.413043478261,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504685
+    },
+    {
+      "name": "途径点 289",
+      "x": 4461.976086956522,
+      "y": 2894.3782608695656,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 290",
+      "x": 4423.647826086956,
+      "y": 2894.3434782608697,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.0519954750471
+    },
+    {
+      "name": "途径点 291",
+      "x": 4346.9913043478255,
+      "y": 2894.2739130434784,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 292",
+      "x": 4270.334782608696,
+      "y": 2894.204347826087,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 293",
+      "x": 4193.678260869565,
+      "y": 2894.134782608696,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 294",
+      "x": 4117.021739130434,
+      "y": 2894.0652173913045,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 295",
+      "x": 4040.365217391304,
+      "y": 2893.995652173913,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 296",
+      "x": 3963.7086956521734,
+      "y": 2893.926086956522,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 297",
+      "x": 3887.052173913043,
+      "y": 2893.8565217391306,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 298",
+      "x": 3810.395652173913,
+      "y": 2893.7869565217393,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 299",
+      "x": 3733.739130434782,
+      "y": 2893.717391304348,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 300",
+      "x": 3657.0826086956517,
+      "y": 2893.6478260869567,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 301",
+      "x": 3580.4260869565214,
+      "y": 2893.5782608695654,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 302",
+      "x": 3503.7695652173907,
+      "y": 2893.508695652174,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 303",
+      "x": 3427.113043478261,
+      "y": 2893.439130434783,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 304",
+      "x": 3350.45652173913,
+      "y": 2893.3695652173915,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 305",
+      "x": 3273.7999999999997,
+      "y": 2893.3,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 260.802916445041
+    },
+    {
+      "name": "途径点 306",
+      "x": 3206.7043029771903,
+      "y": 2916.6448350827013,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 250.81550633131678
+    },
+    {
+      "name": "途径点 307",
+      "x": 3139.6086059543813,
+      "y": 2939.9896701654025,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 250.81550633131656
+    },
+    {
+      "name": "途径点 308",
+      "x": 3072.5129089315724,
+      "y": 2963.334505248104,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 250.8155063313166
+    },
+    {
+      "name": "途径点 309",
+      "x": 3005.417211908763,
+      "y": 2986.679340330805,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 263.4173349417787
+    },
+    {
+      "name": "途径点 310",
+      "x": 2971.8906038984287,
+      "y": 2974.9460532242374,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.28848461877715
+    },
+    {
+      "name": "途径点 311",
+      "x": 2955.1272998932614,
+      "y": 2969.0794096709533,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187775
+    },
+    {
+      "name": "途径点 312",
+      "x": 2938.363995888094,
+      "y": 2963.212766117669,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187773
+    },
+    {
+      "name": "途径点 313",
+      "x": 2929.98234388551,
+      "y": 2960.279444341027,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187775
+    },
+    {
+      "name": "途径点 314",
+      "x": 2921.6006918829266,
+      "y": 2957.346122564385,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.28848461877794
+    },
+    {
+      "name": "途径点 315",
+      "x": 2913.219039880343,
+      "y": 2954.412800787743,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187775
+    },
+    {
+      "name": "途径点 316",
+      "x": 2904.8373878777593,
+      "y": 2951.479479011101,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.288484618777
+    },
+    {
+      "name": "途径点 317",
+      "x": 2896.4557358751754,
+      "y": 2948.546157234459,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187775
+    },
+    {
+      "name": "途径点 318",
+      "x": 2888.074083872592,
+      "y": 2945.612835457817,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.2884846187776
+    },
+    {
+      "name": "途径点 319",
+      "x": 2871.3107798674246,
+      "y": 2939.7461919045327,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.28848461877726
+    },
+    {
+      "name": "途径点 320",
+      "x": 2804.2575638467556,
+      "y": 2916.2796176913967,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 289.28848461877726
+    },
+    {
+      "name": "途径点 321",
+      "x": 2737.2043478260866,
+      "y": 2892.8130434782606,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 279.301074505053
+    },
+    {
+      "name": "途径点 322",
+      "x": 2660.5478260869563,
+      "y": 2892.7434782608693,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 323",
+      "x": 2583.891304347826,
+      "y": 2892.673913043478,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 324",
+      "x": 2507.2347826086957,
+      "y": 2892.6043478260867,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 325",
+      "x": 2430.578260869565,
+      "y": 2892.5347826086954,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 326",
+      "x": 2353.9217391304346,
+      "y": 2892.465217391304,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 327",
+      "x": 2277.265217391304,
+      "y": 2892.395652173913,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 328",
+      "x": 2200.6086956521735,
+      "y": 2892.3260869565215,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 329",
+      "x": 2123.9521739130428,
+      "y": 2892.25652173913,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 330",
+      "x": 2047.295652173913,
+      "y": 2892.186956521739,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 331",
+      "x": 1970.6391304347821,
+      "y": 2892.1173913043476,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 332",
+      "x": 1893.9826086956523,
+      "y": 2892.0478260869563,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 333",
+      "x": 1817.3260869565215,
+      "y": 2891.978260869565,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 334",
+      "x": 1740.6695652173908,
+      "y": 2891.9086956521737,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 335",
+      "x": 1664.013043478261,
+      "y": 2891.8391304347824,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 336",
+      "x": 1587.3565217391301,
+      "y": 2891.769565217391,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 270.05199547504697
+    },
+    {
+      "name": "途径点 337",
+      "x": 1510.6999999999998,
+      "y": 2891.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 299.20082837885883
+    },
+    {
+      "name": "途径点 338",
+      "x": 1536.91,
+      "y": 2863.575,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388389
+    },
+    {
+      "name": "途径点 339",
+      "x": 1563.1200000000001,
+      "y": 2835.45,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388366
+    },
+    {
+      "name": "途径点 340",
+      "x": 1589.33,
+      "y": 2807.325,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388366
+    },
+    {
+      "name": "途径点 341",
+      "x": 1615.54,
+      "y": 2779.2,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388378
+    },
+    {
+      "name": "途径点 342",
+      "x": 1667.96,
+      "y": 2722.95,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388378
+    },
+    {
+      "name": "途径点 343",
+      "x": 1720.38,
+      "y": 2666.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388378
+    },
+    {
+      "name": "途径点 344",
+      "x": 1772.8000000000002,
+      "y": 2610.45,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388372
+    },
+    {
+      "name": "途径点 345",
+      "x": 1825.22,
+      "y": 2554.2,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388372
+    },
+    {
+      "name": "途径点 346",
+      "x": 1877.64,
+      "y": 2497.95,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388372
+    },
+    {
+      "name": "途径点 347",
+      "x": 1930.06,
+      "y": 2441.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388372
+    },
+    {
+      "name": "途径点 348",
+      "x": 1982.48,
+      "y": 2385.45,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 42.98148484388378
+    },
+    {
+      "name": "途径点 349",
+      "x": 2034.9,
+      "y": 2329.2,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 49.65794347112353
+    },
+    {
+      "name": "途径点 350",
+      "x": 2070.55,
+      "y": 2310.6499999999996,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.51038934382899
+    },
+    {
+      "name": "途径点 351",
+      "x": 2106.2,
+      "y": 2292.1,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 77.59829008484536
+    },
+    {
+      "name": "途径点 352",
+      "x": 2183.305555555555,
+      "y": 2285.8555555555554,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 353",
+      "x": 2260.411111111111,
+      "y": 2279.611111111111,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052642
+    },
+    {
+      "name": "途径点 354",
+      "x": 2337.5166666666664,
+      "y": 2273.366666666667,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052642
+    },
+    {
+      "name": "途径点 355",
+      "x": 2414.6222222222223,
+      "y": 2267.1222222222223,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 356",
+      "x": 2491.7277777777776,
+      "y": 2260.8777777777777,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 357",
+      "x": 2568.833333333333,
+      "y": 2254.633333333333,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 358",
+      "x": 2645.938888888889,
+      "y": 2248.3888888888887,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 359",
+      "x": 2723.0444444444443,
+      "y": 2242.144444444444,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 360",
+      "x": 2800.1499999999996,
+      "y": 2235.8999999999996,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052642
+    },
+    {
+      "name": "途径点 361",
+      "x": 2877.2555555555555,
+      "y": 2229.6555555555556,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052642
+    },
+    {
+      "name": "途径点 362",
+      "x": 2954.361111111111,
+      "y": 2223.411111111111,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 363",
+      "x": 3031.4666666666667,
+      "y": 2217.1666666666665,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 364",
+      "x": 3108.572222222222,
+      "y": 2210.922222222222,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 365",
+      "x": 3185.677777777778,
+      "y": 2204.6777777777775,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052637
+    },
+    {
+      "name": "途径点 366",
+      "x": 3262.783333333333,
+      "y": 2198.4333333333334,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052637
+    },
+    {
+      "name": "途径点 367",
+      "x": 3339.8888888888887,
+      "y": 2192.188888888889,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 368",
+      "x": 3416.9944444444445,
+      "y": 2185.9444444444443,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 85.36996803052625
+    },
+    {
+      "name": "途径点 369",
+      "x": 3494.1,
+      "y": 2179.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 88.21472755931916
+    },
+    {
+      "name": "途径点 370",
+      "x": 3568.3363636363633,
+      "y": 2181.2272727272725,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 371",
+      "x": 3642.572727272727,
+      "y": 2182.754545454545,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 372",
+      "x": 3716.8090909090906,
+      "y": 2184.281818181818,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 373",
+      "x": 3791.0454545454545,
+      "y": 2185.8090909090906,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 374",
+      "x": 3865.281818181818,
+      "y": 2187.3363636363633,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920476
+    },
+    {
+      "name": "途径点 375",
+      "x": 3939.518181818182,
+      "y": 2188.8636363636365,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920476
+    },
+    {
+      "name": "途径点 376",
+      "x": 4013.754545454545,
+      "y": 2190.390909090909,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 377",
+      "x": 4087.990909090909,
+      "y": 2191.918181818182,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 378",
+      "x": 4162.227272727273,
+      "y": 2193.4454545454546,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 379",
+      "x": 4236.463636363636,
+      "y": 2194.9727272727273,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 91.17858599920453
+    },
+    {
+      "name": "途径点 380",
+      "x": 4310.7,
+      "y": 2196.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 26.71437552998981
+    },
+    {
+      "name": "途径点 381",
+      "x": 4256.5199999999995,
+      "y": 2155.12,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 307.3707985232131
+    },
+    {
+      "name": "途径点 382",
+      "x": 4202.34,
+      "y": 2113.74,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 307.370798523213
+    },
+    {
+      "name": "途径点 383",
+      "x": 4148.16,
+      "y": 2072.36,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 307.3707985232129
+    },
+    {
+      "name": "途径点 384",
+      "x": 4093.98,
+      "y": 2030.98,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 307.3707985232131
+    },
+    {
+      "name": "途径点 385",
+      "x": 4039.8,
+      "y": 1989.6,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 300.94827775306976
+    },
+    {
+      "name": "途径点 386",
+      "x": 3971.092857142857,
+      "y": 1957.292857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 387",
+      "x": 3902.3857142857146,
+      "y": 1924.9857142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 388",
+      "x": 3833.6785714285716,
+      "y": 1892.6785714285713,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 389",
+      "x": 3764.9714285714285,
+      "y": 1860.3714285714284,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 390",
+      "x": 3696.264285714286,
+      "y": 1828.0642857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 391",
+      "x": 3627.557142857143,
+      "y": 1795.7571428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945203
+    },
+    {
+      "name": "途径点 392",
+      "x": 3558.85,
+      "y": 1763.45,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 393",
+      "x": 3490.1428571428573,
+      "y": 1731.142857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945205
+    },
+    {
+      "name": "途径点 394",
+      "x": 3421.4357142857143,
+      "y": 1698.8357142857142,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 395",
+      "x": 3352.7285714285717,
+      "y": 1666.5285714285715,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 396",
+      "x": 3284.0214285714287,
+      "y": 1634.2214285714285,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 397",
+      "x": 3215.3142857142857,
+      "y": 1601.9142857142856,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945205
+    },
+    {
+      "name": "途径点 398",
+      "x": 3146.607142857143,
+      "y": 1569.6071428571427,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 295.1836227945204
+    },
+    {
+      "name": "途径点 399",
+      "x": 3077.9,
+      "y": 1537.3,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 359.15515211735783
+    },
+    {
+      "name": "途径点 400",
+      "x": 3145.614285714286,
+      "y": 1502.2785714285715,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 401",
+      "x": 3213.3285714285716,
+      "y": 1467.2571428571428,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 402",
+      "x": 3281.0428571428574,
+      "y": 1432.2357142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.65226172336179
+    },
+    {
+      "name": "途径点 403",
+      "x": 3348.7571428571428,
+      "y": 1397.2142857142858,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.65226172336173
+    },
+    {
+      "name": "途径点 404",
+      "x": 3416.4714285714285,
+      "y": 1362.192857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 405",
+      "x": 3484.1857142857143,
+      "y": 1327.1714285714286,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.6522617233619
+    },
+    {
+      "name": "途径点 406",
+      "x": 3551.9,
+      "y": 1292.15,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 407",
+      "x": 3619.614285714286,
+      "y": 1257.1285714285714,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 408",
+      "x": 3687.3285714285716,
+      "y": 1222.107142857143,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 409",
+      "x": 3755.0428571428574,
+      "y": 1187.0857142857142,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.65226172336173
+    },
+    {
+      "name": "途径点 410",
+      "x": 3822.7571428571428,
+      "y": 1152.0642857142857,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.65226172336179
+    },
+    {
+      "name": "途径点 411",
+      "x": 3890.4714285714285,
+      "y": 1117.0428571428572,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 412",
+      "x": 3958.1857142857143,
+      "y": 1082.0214285714285,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 62.652261723361846
+    },
+    {
+      "name": "途径点 413",
+      "x": 4025.9,
+      "y": 1047,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 74.22043376083474
+    },
+    {
+      "name": "途径点 414",
+      "x": 4094.2200000000003,
+      "y": 1043.58,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.13424859529852
+    },
+    {
+      "name": "途径点 415",
+      "x": 4162.54,
+      "y": 1040.16,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.13424859529852
+    },
+    {
+      "name": "途径点 416",
+      "x": 4230.86,
+      "y": 1036.74,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.13424859529852
+    },
+    {
+      "name": "途径点 417",
+      "x": 4299.18,
+      "y": 1033.3200000000002,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 87.13424859529852
+    },
+    {
+      "name": "途径点 418",
+      "x": 4367.5,
+      "y": 1029.9,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 121.3234533586272
+    },
+    {
+      "name": "途径点 419",
+      "x": 4403.26,
+      "y": 1096.66,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    },
+    {
+      "name": "途径点 420",
+      "x": 4439.02,
+      "y": 1163.42,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502178
+    },
+    {
+      "name": "途径点 421",
+      "x": 4474.78,
+      "y": 1230.18,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502178
+    },
+    {
+      "name": "途径点 422",
+      "x": 4510.54,
+      "y": 1296.94,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    },
+    {
+      "name": "途径点 423",
+      "x": 4546.3,
+      "y": 1363.7,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    },
+    {
+      "name": "途径点 424",
+      "x": 4582.06,
+      "y": 1430.46,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    },
+    {
+      "name": "途径点 425",
+      "x": 4617.820000000001,
+      "y": 1497.22,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502178
+    },
+    {
+      "name": "途径点 426",
+      "x": 4653.58,
+      "y": 1563.98,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502178
+    },
+    {
+      "name": "途径点 427",
+      "x": 4689.34,
+      "y": 1630.74,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    },
+    {
+      "name": "终点",
+      "x": 4725.1,
+      "y": 1697.5,
+      "map": {
+        "id": "100000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "facingDegrees": 151.82426791502155
+    }
+  ]
+}
