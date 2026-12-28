@@ -1,0 +1,2501 @@
+{
+  "schemaVersion": 4,
+  "autoPickup": true,
+  "name": "建材——细碎的星结之辉·弗利斯城邦（全）",
+  "map": {
+    "id": "101000",
+    "floor": 0,
+    "coordinateVersion": "map-pixel-v1"
+  },
+  "points": [
+    {
+      "name": "花林幽境·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-flower-woods",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 1668.78,
+        "y": 5773.06
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 6 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 6
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2083.03,
+      "y": 5597.86,
+      "facingDegrees": 270
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2073.86,
+      "y": 5597.36,
+      "facingDegrees": 265
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2080.11,
+      "y": 5618.97,
+      "facingDegrees": 138
+    },
+    {
+      "name": "花林幽境·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-flower-woods",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 1668.78,
+        "y": 5773.06
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1612.14,
+      "y": 5917.25,
+      "facingDegrees": 152
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1619.81,
+      "y": 5926.68,
+      "facingDegrees": 179
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1611.65,
+      "y": 5931.91,
+      "facingDegrees": 245
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1659.73,
+      "y": 6070.73,
+      "facingDegrees": 332
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1651.72,
+      "y": 6062.97,
+      "facingDegrees": 307
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1618.61,
+      "y": 6075.28,
+      "facingDegrees": 279
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1519.94,
+      "y": 6062.44,
+      "facingDegrees": 240
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1499.3,
+      "y": 6069.93,
+      "facingDegrees": 234
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1489.76,
+      "y": 6060.83,
+      "facingDegrees": 330
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1483.84,
+      "y": 6045.9,
+      "facingDegrees": 326
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 9 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 9
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1250.38,
+      "y": 6077.2,
+      "facingDegrees": 114
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1262.77,
+      "y": 6078.7,
+      "facingDegrees": 98
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1275.27,
+      "y": 6096.91,
+      "facingDegrees": 77
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1239.72,
+      "y": 6124.83,
+      "facingDegrees": 0
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1342.07,
+      "y": 6139.6,
+      "facingDegrees": 0
+    },
+    {
+      "name": "缤纷巡游团·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-parade",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2002.22,
+        "y": 3999.21
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 3 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 3
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2241.78,
+      "y": 4290.4,
+      "facingDegrees": 144
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2247.27,
+      "y": 4298.58,
+      "facingDegrees": 129
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2251,
+      "y": 4294.67,
+      "facingDegrees": 51
+    },
+    {
+      "name": "缤纷巡游团·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-parade",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2002.22,
+        "y": 3999.21
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1714.84,
+      "y": 3458.98,
+      "facingDegrees": 337
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1706.68,
+      "y": 3446.58,
+      "facingDegrees": 298
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1707.93,
+      "y": 3439.43,
+      "facingDegrees": 0
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1702.93,
+      "y": 3441.22,
+      "facingDegrees": 241
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1142.96,
+      "y": 3765.49,
+      "facingDegrees": 270
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1127.36,
+      "y": 3768.04,
+      "facingDegrees": 239
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1116,
+      "y": 3783.16,
+      "facingDegrees": 225
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 8 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 8
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 743.44,
+      "y": 3955.1,
+      "facingDegrees": 84
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 756.96,
+      "y": 3954.63,
+      "facingDegrees": 194
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 735.33,
+      "y": 4335.78,
+      "facingDegrees": 136
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 685.55,
+      "y": 4320.24,
+      "facingDegrees": 286
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 661.08,
+      "y": 4322.38,
+      "facingDegrees": 275
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 735.89,
+      "y": 4336.76,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1196.06,
+      "y": 4528.56,
+      "facingDegrees": 105
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1214.3,
+      "y": 4532.9,
+      "facingDegrees": 135
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 3 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 3
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1230.35,
+      "y": 4843.95,
+      "facingDegrees": 27
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1254.75,
+      "y": 4767.61,
+      "facingDegrees": 23
+    },
+    {
+      "name": "护林员之家·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-ranger-home",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2181.25,
+        "y": 2047.67
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 15 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 15
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1819.15,
+      "y": 1797.36,
+      "facingDegrees": 87
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1835.13,
+      "y": 1797.31,
+      "facingDegrees": 61
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 1849.41,
+      "y": 1809.45,
+      "facingDegrees": 126
+    },
+    {
+      "name": "护林员之家·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-ranger-home",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2181.25,
+        "y": 2047.67
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2335.52,
+      "y": 2266.66,
+      "facingDegrees": 58
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2354.1,
+      "y": 2254.36,
+      "facingDegrees": 69
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2353.29,
+      "y": 2274.11,
+      "facingDegrees": 210
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2335.43,
+      "y": 2267.32,
+      "facingDegrees": 0
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 7 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 7
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2451.24,
+      "y": 2284.05,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2730.18,
+      "y": 2158.34,
+      "facingDegrees": 32
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2736.78,
+      "y": 2159.8,
+      "facingDegrees": 98
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 2745.71,
+      "y": 2170.16,
+      "facingDegrees": 121
+    },
+    {
+      "name": "执言者祭坛·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-speaker-altar",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 4345.68,
+        "y": 2470.09
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4030,
+      "y": 2600.5,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4028.04,
+      "y": 2591.04,
+      "facingDegrees": 355
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4015.18,
+      "y": 2586.58,
+      "facingDegrees": 21
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4078.04,
+      "y": 2585.15,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4164.65,
+      "y": 2491.4,
+      "facingDegrees": 23
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4168.22,
+      "y": 2481.22,
+      "facingDegrees": 29
+    },
+    {
+      "name": "执言者祭坛·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-speaker-altar",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 4345.68,
+        "y": 2470.09
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 8 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 8
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4219.31,
+      "y": 1925.45,
+      "facingDegrees": 164
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4199.81,
+      "y": 1948.65,
+      "facingDegrees": 201
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4211.02,
+      "y": 1954.88,
+      "facingDegrees": 125
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4244.53,
+      "y": 1939.58,
+      "facingDegrees": 82
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4365.25,
+      "y": 1934.11,
+      "facingDegrees": 83
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4375.43,
+      "y": 1929.47,
+      "facingDegrees": 93
+    },
+    {
+      "name": "执言者祭坛·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-speaker-altar",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 4345.68,
+        "y": 2470.09
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 1 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 1
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5806.28,
+      "y": 1887.05,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5810.38,
+      "y": 1895.82,
+      "facingDegrees": 121.80000000000001
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5785.58,
+      "y": 1910.44,
+      "facingDegrees": 241
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5774.6,
+      "y": 1941.7,
+      "facingDegrees": 340
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5788.06,
+      "y": 1955.9,
+      "facingDegrees": 127
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6200.15,
+      "y": 1808.15,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6211.26,
+      "y": 1804.77,
+      "facingDegrees": 57
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 6212.15,
+      "y": 1796.02,
+      "facingDegrees": 342
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 8 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 8
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5887.99,
+      "y": 1365.29,
+      "facingDegrees": 11
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5890.11,
+      "y": 1352.84,
+      "facingDegrees": 0
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 5878.68,
+      "y": 1358.38,
+      "facingDegrees": 235
+    },
+    {
+      "name": "融冬湖·星脉节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-winter-lake",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 3527.81,
+        "y": 2104.46
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 8 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 8
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3955.67,
+      "y": 2116.85,
+      "facingDegrees": 43
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3966.77,
+      "y": 2106.95,
+      "facingDegrees": 140
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3978.35,
+      "y": 2124.35,
+      "facingDegrees": 24
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3983.17,
+      "y": 2112.57,
+      "facingDegrees": 18
+    },
+    {
+      "name": "弗利斯城·星脉节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-fris-city",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2875.34,
+        "y": 3388.65
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 15 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 15
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3089.89,
+      "y": 2883.27,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3110.43,
+      "y": 2901.35,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3114,
+      "y": 2906.04,
+      "facingDegrees": 120
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3116.46,
+      "y": 2902.46,
+      "facingDegrees": 78
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3121.37,
+      "y": 2905.37,
+      "facingDegrees": 163
+    },
+    {
+      "name": "弗利斯城·星脉节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-fris-city",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 2875.34,
+        "y": 3388.65
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 10 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 10
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3087.51,
+      "y": 4098.84,
+      "facingDegrees": 316
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3075.54,
+      "y": 4082.97,
+      "facingDegrees": 329
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3075.8,
+      "y": 4085.5,
+      "facingDegrees": 304
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 3071.61,
+      "y": 4085.11,
+      "facingDegrees": 336
+    },
+    {
+      "name": "贡多洛镇·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-fertile-valley",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 4284.66,
+        "y": 4174.93
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4572.59,
+      "y": 3695.9,
+      "facingDegrees": 140
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4585.71,
+      "y": 3711.71,
+      "facingDegrees": 64
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4589.74,
+      "y": 3710,
+      "facingDegrees": 16
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4591.6,
+      "y": 3703.42,
+      "facingDegrees": 0
+    },
+    {
+      "name": "终战之痕·星脉节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-last-battle",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 4228.91,
+        "y": 5799.42
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4453.14,
+      "y": 6250.65,
+      "facingDegrees": 214
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4444.83,
+      "y": 6260.78,
+      "facingDegrees": 205
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4444.12,
+      "y": 6271.5,
+      "facingDegrees": 216
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 2 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 2
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4298.35,
+      "y": 6485.29,
+      "facingDegrees": 218
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4292.03,
+      "y": 6494.17,
+      "facingDegrees": 203
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4296.88,
+      "y": 6496.07,
+      "facingDegrees": 133
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4315.95,
+      "y": 6509.35,
+      "facingDegrees": 198
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4301.31,
+      "y": 6558.45,
+      "facingDegrees": 0
+    },
+    {
+      "name": "壬阳关·简易节点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "teleportId": "city-renyang-pass",
+      "landing": {
+        "map": {
+          "id": "101000",
+          "floor": 0,
+          "coordinateVersion": "map-pixel-v1"
+        },
+        "x": 5128.86,
+        "y": 6435.68
+      }
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 5 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 5
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4667.93,
+      "y": 6443.52,
+      "facingDegrees": 95
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4685.34,
+      "y": 6443.08,
+      "facingDegrees": 100
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4700.52,
+      "y": 6431.02,
+      "facingDegrees": 347
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4697.84,
+      "y": 6421.87,
+      "facingDegrees": 340
+    },
+    {
+      "name": "上坐骑·飞行 1",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "mount",
+        "mountType": "flying",
+        "slot": 1
+      }
+    },
+    {
+      "name": "上升 4 秒",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "ascend",
+        "seconds": 4
+      }
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4950.8,
+      "y": 5757.98,
+      "facingDegrees": 0
+    },
+    {
+      "name": "下坐骑",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "action": {
+        "kind": "dismount"
+      }
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4956.07,
+      "y": 5738.64,
+      "facingDegrees": 0
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4948.04,
+      "y": 5737.57,
+      "facingDegrees": 0
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4938.75,
+      "y": 5735.78,
+      "facingDegrees": 324
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4838.52,
+      "y": 5715.72,
+      "facingDegrees": 0
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4840.36,
+      "y": 5723.1,
+      "facingDegrees": 120
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4838.04,
+      "y": 5730.96,
+      "facingDegrees": 120
+    },
+    {
+      "name": "途径点",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4836.97,
+      "y": 5735.07,
+      "facingDegrees": 63
+    },
+    {
+      "name": "细碎的星结之辉",
+      "map": {
+        "id": "101000",
+        "floor": 0,
+        "coordinateVersion": "map-pixel-v1"
+      },
+      "x": 4832.15,
+      "y": 5751.5,
+      "facingDegrees": 212
+    }
+  ],
+  "markKibo": true
+}
