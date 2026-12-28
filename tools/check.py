@@ -66,8 +66,8 @@ def validate(route, official):
     require(isinstance(pts, list) and 1 <= len(pts) <= 2000 and pts[0]["map"] == route["map"], "点位数或起始地图不符")
     mount = None
     moved = False
-    for p in pts:
-        fields(p, "name map x y facingDegrees teleportId landing action preciseLanding")
+    for i, p in enumerate(pts):
+        fields(p, "name map x y facingDegrees teleportId landing action preciseLanding landingRadius")
         require(isinstance(p["name"], str) and 0 < len(p["name"].strip()) <= 80, "点名无效")
         _, width = location(p["map"])
         require(type(p.get("preciseLanding", False)) is bool, "落脚开关无效")
@@ -111,9 +111,15 @@ def validate(route, official):
                 fields(landing, "map x y")
                 coordinates(landing, location(landing["map"])[1])
         else:
-            fields(p, "name map x y facingDegrees preciseLanding")
+            fields(p, "name map x y facingDegrees preciseLanding landingRadius")
             coordinates(p, width)
             require(number(p["facingDegrees"], 0, 360) and p["facingDegrees"] < 360, "朝向无效")
+            if "landingRadius" in p:
+                following = pts[i + 1] if i + 1 < len(pts) else None
+                require(number(p["landingRadius"], 2, 7) and p.get("preciseLanding") and mount == "flying"
+                        and isinstance(following, dict) and following.get("map") == p["map"]
+                        and following.get("action") == {"kind": "dismount"},
+                        "落点半径须为 2～7 像素，仅适用于同图飞行下骑前的精确落点")
             moved = True
     require(moved, "路线至少需一个移动点")
     return location(route["map"])[0]

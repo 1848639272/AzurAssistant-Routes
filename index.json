@@ -12,6 +12,16 @@
       "sha256": "500a3a9e52ae7802ac907b1b66f507b9fe67a4f77c3ee4e64daebd2f87cdc926"
     },
     {
+      "name": "【内置】弗利斯城邦-每日随机宝箱",
+      "description": "50 个随机宝箱点、1 个宝箱怪点。需解锁城邦飞行，1 号坐骑推荐蝴蝶。默认开启自动采集和特殊奇波截图，关闭自动战斗。纯跑图约 55 分钟，采集耗时另计。",
+      "map": "弗利斯城邦",
+      "category": "助手内置",
+      "author": "AzurAssistant",
+      "steps": 274,
+      "path": "助手内置/【内置】弗利斯城邦-每日随机宝箱-5ce55d87.json",
+      "sha256": "00b6fe45dbbc1c48b504a588a4359ac43a733bf4b6e5675d25475fbffc72a2c6"
+    },
+    {
       "name": "【内置】弗利斯城邦-特殊奇波扫图",
       "description": "全图扫描特殊奇波，发现后自动截图。1 号坐骑推荐蝴蝶，约 50 分钟。",
       "map": "弗利斯城邦",
@@ -29,7 +39,7 @@
       "author": "AzurAssistant",
       "steps": 329,
       "path": "助手内置/【内置】弗利斯城邦-采蛋-3f28f8e9.json",
-      "sha256": "88592b47a61e283e807f42f5fa404347fb2998e84b552d591fb769e0be6a254a"
+      "sha256": "1d0e57992f6cf07614cefc74df9629b781fad79dc8a1bcc85f4213184d94d9c2"
     },
     {
       "name": "【内置】新芽山谷-每日随机宝箱",
@@ -37,9 +47,9 @@
       "map": "新芽山谷",
       "category": "助手内置",
       "author": "AzurAssistant",
-      "steps": 281,
+      "steps": 279,
       "path": "助手内置/【内置】新芽山谷-每日随机宝箱-7a08b1e8.json",
-      "sha256": "fe7ff4bafb5b5fa4cbc88e3aea9981182551652e1695fc04e7f9031c8d2569fb"
+      "sha256": "0f1915b7399e02c8897092bb50fabda88dc4d6fa5c74b9d1ce65ed608db3a2c3"
     },
     {
       "name": "【内置】新芽山谷-特殊奇波扫图",
